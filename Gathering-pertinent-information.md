@@ -59,7 +59,7 @@ The physical connection is realized as a serial bus with a fixed data rate of 96
 ## design of a vending machine
 ![](https://www.vendnetusa.com/Conlux/CCM5G_Series/CCM5G_Series_Manual/images/029.jpg)
 ![](https://www.vendnetusa.com/Conlux/CCM5G_Series/CCM5G_Series_Manual/images/032.jpg)
- 
+# Example 4: News paper vending Machine 
 
 
 
