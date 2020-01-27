@@ -1,0 +1,3 @@
+# PROBLEM DEFINITION 
+
+Design a automatic drill bit dispenser machine,which can dispense a collect drill bits. The machine should be safe and user-friendly. The total time duration required to build this machine  should be less than three months. The total cost should not exceed Rs.6000. The machine should have four different compartments to store a total of 100 drill bits of 4 different sizes. The machine should permit the user to select the size of drill bit and dispense the drill bit or collect it only after student authentication.
