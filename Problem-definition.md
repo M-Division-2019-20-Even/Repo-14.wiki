@@ -4,6 +4,8 @@ Need statement: Thinkering lab is in need of an automatic drill bit dispenser, w
 |sl.no|Questions| Answer |Objective /Function /Constraint|
 |-----|---------|--------|-------------------------------|
 |1|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
+|2|Machine should be fixed or portable?|The Machine should be automatic|Objective|
+
 
 
 
