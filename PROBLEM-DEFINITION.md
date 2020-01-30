@@ -18,8 +18,7 @@ Thinkering lab is in need of an automatic drill bit dispenser, which should be a
 |11|How many drill bits should be dispensed per minute?|At least two drill bits should be dispensed per minute|Constraint|
 |12|Which kind of drill bits are frequently used?|Drill bits in fractional sizes 2 mm,3 mm,4 mm,5 mm.|Constraint|
 |13|What is the making cost of the machine ?|The making cost should be less than Rs.6000|Constraint|
-|14|What are the other functions and features of the dispenser machine?|*Scanning of user ID to authenticate students  *Provision for entering the required data by user *Display screen for displaying the user's input * Storage compartments should be labeled for quick identification and organization *The machine should be able to dispense the required size and quantity of drill bits entered by user  *Compartment to hold the dispensed drill bits * Compartment to dispense drill bits 
-*Compartment to collect drill bits *Proper locking facility when not in use *An indicator to signal the process completion.     |Function|
+|14|What are the other functions and features of the dispenser machine?| * Scanning of user ID to authenticate students    * Provision for entering the required data by user * Display screen for displaying the user's input * Storage compartments should be labeled for quick identification and organization * The machine should be able to dispense the required size and quantity of drill bits entered by user  * Compartment to hold the dispensed drill bits * Compartment to dispense drill bits * Compartment to collect drill bits *Proper locking facility when not in use *An indicator to signal the process completion.|Function|
 
 ## Basic Observations And Requirements
 |Sl.No|Observation |Requirements|
