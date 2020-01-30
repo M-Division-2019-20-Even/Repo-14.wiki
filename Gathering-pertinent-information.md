@@ -59,7 +59,62 @@ The physical connection is realized as a serial bus with a fixed data rate of 96
 ## design of a vending machine
 ![](https://www.vendnetusa.com/Conlux/CCM5G_Series/CCM5G_Series_Manual/images/029.jpg)
 ![](https://www.vendnetusa.com/Conlux/CCM5G_Series/CCM5G_Series_Manual/images/032.jpg)
-# Example 4: News paper vending Machine 
+# EXAMPLE 4 MILK VENDING MACHINE:
+## Parts:
+* Bill validator.
+* Coin mechanism.
+* Control board.
+* Money safe.
+* Power reset button.
+* Storage label.
+* Electrical label.
+* Bill acceptor.
+* Select button.
+* Product outlet.
+* Sensors.
+## Features:
+* The machine outer body is made up of AISIS.S.304foodgrade
+* Electronic push button operated with separate button for dispensing 200ml,500m1 and 1000m1
+* ProgrammableTankcleaningwithshowertypeforcedhotwaterspraycleaning100degrees,
+* with special S.S.304 rotating spray nozzle,separate boiler with a cut of the system for hot water
+cleaning
+* Special high-speedmotorpumpwithpressureisusedtowaterforcleaningprocessandalsofor
+milk for dispensing
+* SS304 agitator blade for even distribution and to avoid any ice formation
+* SS304 doors with locking arrangements
+* Provision for water & milk in let and draining of waste milk provided
+* The speed of vending in 200m1 in 1 seconds and 500m1 in 2.5 seconds and 1000m1 in 4.5
+seconds
+* Control panel is provided for controlling refrigeration,water heating,on & off of machines
+* GPRS system is also attached
+## Other Details:
+* Construction :All S.S.304 Including Pipe & Frming5
+* Working Through : Push Button System & Coin System
+* Machine Control System :Electrical Controls
+* Vending Range: 200ml To 1000ml
+* Vending Speed Of 1000ml :4351 Ms
+* Vending Speed Of 5ooml: 2451 Ms
+* Vending Speed Of 200ml :1101 Ms
+* Vending System :Digital Timer Controller
+* Cleaning System :Through Water Heating Process
+* Led Bulb Provided
+* Milk Pump Provided
+## Working:
+Vending machines measure coins and read paper money. Each machine differs slightly,but
+in general,it identifies each coin with an electromagnetic field which measures thickness
+and diameter .Dollar bills are scanned with a laser,which transmits to a small computer that
+deciphers each denomination....Collect the money .We have firm allegiance in developing
+finest grade Milk Vending Machine . We have developed a state of art infrastructure to develop
+the innovative range of milk vending machine that is widely popular for its robust design and
+ease of use . The offered machine is widely installed at dairy farms and milk dispenser shops.
+Designed and developed a tour well-integrated setup the offered machine comes in various milk
+capacity.Further,we are sourcing the best-suited components for developing the high
+performing machine which is accessible from us with dispenser options
+
+
+
+
+
 
 
 
