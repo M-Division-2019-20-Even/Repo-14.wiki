@@ -1,4 +1,4 @@
-### # Problem Definition
+# Problem Definition
 ## Need Statement:
 Thinkering lab is in need of an automatic drill bit dispenser, which should be able to dispense and collect drill bits after student authentication.
 
