@@ -1,6 +1,6 @@
 # 3D Model and Circuit diagram
 ![](https://github.com/M-Division-2019-20-Even/Repo-14/blob/master/3D_Model_Image/3D_Model.png)
-
+![](https://github.com/M-Division-2019-20-Even/Repo-14/blob/master/Circuit_diagram/Circuit_diagram.png)
 ## Authentication Subsystem
 ![](https://github.com/M-Division-2019-20-Even/Repo-14/blob/master/3D_Model_Image/Autentication_susbsytem.png)
 ## Display Subsystem
